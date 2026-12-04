@@ -2,6 +2,8 @@
 
 用手勢操控的 Chrome 小恐龍遊戲。透過攝影機即時偵測手部關鍵點，辨識手勢後轉換成鍵盤操作，讓恐龍跳躍或蹲下閃避障礙物。
 
+![Hand Dinosaur demo](docs/demo.gif)
+
 ## 專案特色
 
 - 使用 [MediaPipe Hands](https://google.github.io/mediapipe/solutions/hands) 偵測 21 個手部關鍵點
@@ -84,3 +86,7 @@ python HAND_pos.py
 - 需要攝影機權限，且環境光線會影響手部偵測準確度。
 - `DINO_game.py` 使用 `keyboard.press_and_release()` 模擬鍵盤事件驅動遊戲，跟 `DINO_game_direct.py` 直接把手勢結果傳給角色更新邏輯的作法不同，兩者可依偏好擇一使用。
 - 目前僅辨識「跳躍」與「蹲下」兩種手勢動作，尚未支援其他操作（如重新開始遊戲、暫停等）。
+
+## License
+
+程式碼以 [MIT](LICENSE) 授權釋出。遊戲圖片素材取自 Chrome 離線小恐龍遊戲，版權屬原作者；字型 ARCADECLASSIC 依其原始授權（見 `assets/font/pizzadudedotdk.txt`）。
